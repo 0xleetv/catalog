@@ -50,6 +50,8 @@ Extracted code kept for mechanics and architecture study, not for redeployment.
 * [PNGimg](https://pngimg.com): 100,000+ transparent PNG cutouts.
 * [Uilora](https://www.uilora.com): 700+ animated components for web and mobile, installed through its CLI.
 * [delphi.tools](https://delphi.tools): privacy-first in-browser toolkit of 80+ media, color, typography, asset, and developer utilities.
+* [60fps.design](https://60fps.design): 2,140 motion-design shots from 499 best-in-class apps, filterable by gesture and effect; free interaction and motion reference.
+* [Sentrint](https://sentrint.com): security scanner for AI-built apps. Scans a GitHub repo for leaked keys, open database rules, vulnerable dependencies and risky code, explains each finding in plain English, and writes a copy-paste fix prompt for the AI tool that built the app. Free demo scan and free single-file secret scanner; $10 one-time for 6 scans, $22/month for weekly scans. Run one scan before any real deploy.
 
 ---
 Maintained as the studio's single source for build inputs. Agents and collaborators: pull repos by name from this account.
