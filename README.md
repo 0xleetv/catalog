@@ -12,43 +12,44 @@ The full tool catalog for 0xleetv Studio (UI/UX and interaction design). Every r
 6. [Recut skill](https://github.com/0xleetv/recut): Claude video editing skill by Romeo Onchain, forked from his free giveaway (MIT licence). Learns any creator's edit from a reference clip and recuts new footage in that style: cuts, captions and motion scenes, with 13 tools, 4 caption styles, 4 ready-made looks and 4 motion scenes. Claude edits, you direct. Upstream home [recut.lol](https://recut.lol).
 7. [Atlas Stripe Motion skill](https://github.com/0xleetv/atlas-stripe-motion): Claude motion skill by Atlas (@atlastwts), his free giveaway via atlasscales.app. The 12.5-second Stripe "Afterhours" concert film as an editable Three.js project: foil tickets fan out, checkout assembles under a real cursor, a payment ripple, 500 seats sweep in, sold-out burst, diagonal band reveal. SKILL.md drives it, references/direction.md carries the craft doctrine (shared position, scale and velocity at every scene handoff, the 1920x1080 grid, subframe sampling on fast moves), assets/mix.wav is the 125 BPM score, scripts/build.py builds one offline HTML film, render.mjs exports MP4. Free, credit @atlastwts when used.
 8. [Paper collage film skill](https://github.com/0xleetv/paper-collage-film): Claude Code skill by Ayomide Adeji (@Aygramm_), his free giveaway behind the Claude artifact for his Mona Lisa film “The empty wall” (the giveaway opens on the honor system, no wall in the way). A premium 3D paper-collage explainer engine built on real three.js paper: halftone newsprint cut-outs with scissor borders, torn edges, curl and soft shadows, lens blur, a hand that rips the hero off the wall, a camera that dives through the holes, one-take voice (ElevenLabs or the free Kokoro voice running on your machine), paper sounds and quiet music. The craft rules carry the value: one visual idea per film, one colour hero (black and white newsprint plus one red), three depth layers in every shot, no plain cuts, every spoken word gets its picture on that word. The repo holds the skill (SKILL.md, scripts, references with the full Mona Lisa film code, assets, template) plus his 10-page workflow PDF (all 10 shots, 12 picture prompts, the film-build prompt). His terms: use it for your own films, paid work included; don't resell the skill itself. No upstream repo exists; this is the kit he gave away, credited upstream.
+9. [Product Demo](https://github.com/0xleetv/product-demo): launch film generator from Tread Labs (@tread_fi), forked (MIT licence). Copies a web app's REAL screens in Chrome and renders a short launch film (10 to 45 seconds, dark, landscape, 30 fps) with camera moves, captions, sound effects and an end card, driven by three JSON files (capture.json, film.json, brand.json) and ffmpeg. Styles: launch (default), pro-max, signal, pixel-ember. Ships as an agent skill (skills/product-demo/SKILL.md): point a coding agent at the running app and it reads the code and writes the film. Everything runs on your own machine, nothing uploaded. On record: lifts are stills, movement comes from the camera and cuts only, the app's own animations do not move.
 
 ## UI components and interaction
 
-9. [React Bits](https://github.com/0xleetv/react-bits): animated, interactive React components.
-10. [ReactDrops](https://github.com/0xleetv/reactdrops): WebGL 2 shaders and liquid glass effects.
-11. [Uiverse Galaxy](https://github.com/0xleetv/galaxy): community library of 7,000+ CSS and Tailwind components.
-12. [ForgeUI](https://github.com/0xleetv/forgeui): copy-in component system for marketing sites, 74 React components on Tailwind v4.
-13. [Flowbite](https://github.com/0xleetv/flowbite): open source UI component library and frontend framework.
-14. [Perfect Freehand](https://github.com/0xleetv/perfect-freehand): pressure sensitive freehand drawing.
-15. [Hover Effect](https://github.com/0xleetv/hover-effect): image distortion and hover animations.
-16. [Atropos](https://github.com/0xleetv/atropos): touch friendly 3D parallax hover effects.
-17. [Rare UI](https://github.com/0xleetv/rare-ui): rare animated React components on Tailwind and Motion, installed through the shadcn CLI (32 in the registry: AI chat surfaces like streaming response, model picker and inline AI status, plus gooey nav, fluid orb, odometer counter, OTP input and more). License is MIT plus Commons Clause plus a required attribution: any piece that ships a Rare UI component must show a visible credit link to rareui.com, and the components themselves cannot be resold.
-18. [affectUI](https://github.com/0xleetv/affectui): UI for AI agents. React components for what agents do (runs, tool calls, traces, handoffs, approvals and context) and for the rest of the app: inputs, menus, charts, screens, illustrations and motion. 75 free items on MIT, React 19, shadcn registry; Pro items on affectui.com are paid and not in the repo. Every item is one .tsx file with its styles inside: no Tailwind, no CSS setup, no animation library. Installs through the shadcn CLI or an MCP server that Claude Code, Cursor and Codex can call, and the repo ships agent skills plus a motion folder alongside. Files are synced from the upstream source each release, so fixes land through issues rather than pull requests.
-19. [Motion](https://github.com/0xleetv/motion): the most used animation library for React, forked from motiondivision. Springs, fades, page transitions and buttons that react.
-20. [GSAP](https://github.com/0xleetv/GSAP): the JavaScript animation engine, forked from greensock. Animates anything on a page, scroll choreography included.
+10. [React Bits](https://github.com/0xleetv/react-bits): animated, interactive React components.
+11. [ReactDrops](https://github.com/0xleetv/reactdrops): WebGL 2 shaders and liquid glass effects.
+12. [Uiverse Galaxy](https://github.com/0xleetv/galaxy): community library of 7,000+ CSS and Tailwind components.
+13. [ForgeUI](https://github.com/0xleetv/forgeui): copy-in component system for marketing sites, 74 React components on Tailwind v4.
+14. [Flowbite](https://github.com/0xleetv/flowbite): open source UI component library and frontend framework.
+15. [Perfect Freehand](https://github.com/0xleetv/perfect-freehand): pressure sensitive freehand drawing.
+16. [Hover Effect](https://github.com/0xleetv/hover-effect): image distortion and hover animations.
+17. [Atropos](https://github.com/0xleetv/atropos): touch friendly 3D parallax hover effects.
+18. [Rare UI](https://github.com/0xleetv/rare-ui): rare animated React components on Tailwind and Motion, installed through the shadcn CLI (32 in the registry: AI chat surfaces like streaming response, model picker and inline AI status, plus gooey nav, fluid orb, odometer counter, OTP input and more). License is MIT plus Commons Clause plus a required attribution: any piece that ships a Rare UI component must show a visible credit link to rareui.com, and the components themselves cannot be resold.
+19. [affectUI](https://github.com/0xleetv/affectui): UI for AI agents. React components for what agents do (runs, tool calls, traces, handoffs, approvals and context) and for the rest of the app: inputs, menus, charts, screens, illustrations and motion. 75 free items on MIT, React 19, shadcn registry; Pro items on affectui.com are paid and not in the repo. Every item is one .tsx file with its styles inside: no Tailwind, no CSS setup, no animation library. Installs through the shadcn CLI or an MCP server that Claude Code, Cursor and Codex can call, and the repo ships agent skills plus a motion folder alongside. Files are synced from the upstream source each release, so fixes land through issues rather than pull requests.
+20. [Motion](https://github.com/0xleetv/motion): the most used animation library for React, forked from motiondivision. Springs, fades, page transitions and buttons that react.
+21. [GSAP](https://github.com/0xleetv/GSAP): the JavaScript animation engine, forked from greensock. Animates anything on a page, scroll choreography included.
 
 ## 3D and WebGL
 
-21. [City Tour](https://github.com/0xleetv/city-tour): procedurally generated city built with WebGL and three.js.
-22. [three.js](https://github.com/0xleetv/three.js): the 3D library of the web, forked from mrdoob. Scenes, lights and cameras, right in the browser.
-23. [Google Model Viewer](https://github.com/0xleetv/model-viewer): interactive 3D models on the web and in AR.
-24. [Sketchfab Viewer API](https://github.com/0xleetv/viewer-api): embed and drive Sketchfab 3D viewers.
+22. [City Tour](https://github.com/0xleetv/city-tour): procedurally generated city built with WebGL and three.js.
+23. [three.js](https://github.com/0xleetv/three.js): the 3D library of the web, forked from mrdoob. Scenes, lights and cameras, right in the browser.
+24. [Google Model Viewer](https://github.com/0xleetv/model-viewer): interactive 3D models on the web and in AR.
+25. [Sketchfab Viewer API](https://github.com/0xleetv/viewer-api): embed and drive Sketchfab 3D viewers.
 
 ## Maps, typography and print
 
-25. [Terraink](https://github.com/0xleetv/terraink): cartographic poster engine, vector maps with print export.
-26. [Coddy Round](https://github.com/0xleetv/coddy-round): Audiowide rounded display typeface.
+26. [Terraink](https://github.com/0xleetv/terraink): cartographic poster engine, vector maps with print export.
+27. [Coddy Round](https://github.com/0xleetv/coddy-round): Audiowide rounded display typeface.
 
 ## Tool directory
 
-27. [NoSignups](https://github.com/0xleetv/NoSignups): directory of 274 open source, in browser tools that need no signup. Categories: development, design and graphics, productivity, media, writing, data, privacy and more.
-28. [delphitools](https://github.com/0xleetv/delphitools): privacy-first, local-only web toolkit with 80+ in-browser utilities for digital creatives, UI/UX designers, and frontend developers (0BSD license). Client-side processing with zero server uploads, tracking, or logins. Key studio picks include SVG Optimiser, Palette and Tailwind Shade Generator, Contrast Checker, Font File Explorer, PX to REM Calculator, Image Compressor and Converter, Video to GIF, Video Frame Extractor, and Audio Normaliser. Live suite at [delphi.tools](https://delphi.tools). Detailed studio tool guide in [DELPHI_TOOLS.md](DELPHI_TOOLS.md).
+28. [NoSignups](https://github.com/0xleetv/NoSignups): directory of 274 open source, in browser tools that need no signup. Categories: development, design and graphics, productivity, media, writing, data, privacy and more.
+29. [delphitools](https://github.com/0xleetv/delphitools): privacy-first, local-only web toolkit with 80+ in-browser utilities for digital creatives, UI/UX designers, and frontend developers (0BSD license). Client-side processing with zero server uploads, tracking, or logins. Key studio picks include SVG Optimiser, Palette and Tailwind Shade Generator, Contrast Checker, Font File Explorer, PX to REM Calculator, Image Compressor and Converter, Video to GIF, Video Frame Extractor, and Audio Normaliser. Live suite at [delphi.tools](https://delphi.tools). Detailed studio tool guide in [DELPHI_TOOLS.md](DELPHI_TOOLS.md).
 
 ## Agent engine and sound
 
-29. [OpenAI plugins](https://github.com/0xleetv/plugins): the official Codex plugin catalog, forked. Carries the Remotion, HyperFrames, Game Studio and Figma plugins ready for an agent.
-30. [OpenAI skills](https://github.com/0xleetv/skills): the official skills repo, forked. The system imagegen skill (backgrounds, textures, transparent cutouts), the curated Hatch Pet mascot skill and the speech voice skill live inside.
+30. [OpenAI plugins](https://github.com/0xleetv/plugins): the official Codex plugin catalog, forked. Carries the Remotion, HyperFrames, Game Studio and Figma plugins ready for an agent.
+31. [OpenAI skills](https://github.com/0xleetv/skills): the official skills repo, forked. The system imagegen skill (backgrounds, textures, transparent cutouts), the curated Hatch Pet mascot skill and the speech voice skill live inside.
 
 Indexed repos (not forked, pull from upstream by name):
 
@@ -67,9 +68,9 @@ Indexed repos (not forked, pull from upstream by name):
 
 Extracted code kept for mechanics and architecture study, not for redeployment.
 
-31. [CityRT](https://github.com/0xleetv/cityrt): extracted client bundle from a live city builder site: canvas simulation loop, touch gesture controls, district registry.
-32. [AutoDraw](https://github.com/0xleetv/autodraw): extracted Google AutoDraw assets for drawing suggestion mechanics.
-33. [Coddy Focus](https://github.com/0xleetv/coddy-focus): open source website blocker and focus timer; focus mechanics reference.
+32. [CityRT](https://github.com/0xleetv/cityrt): extracted client bundle from a live city builder site: canvas simulation loop, touch gesture controls, district registry.
+33. [AutoDraw](https://github.com/0xleetv/autodraw): extracted Google AutoDraw assets for drawing suggestion mechanics.
+34. [Coddy Focus](https://github.com/0xleetv/coddy-focus): open source website blocker and focus timer; focus mechanics reference.
 
 ## Indexed sites (not forked)
 
